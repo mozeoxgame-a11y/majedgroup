@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MAJED Business Group. Un proyecto en desarrollo para impulsar ideas, negocios y soluciones digitales.">
+  <meta name="theme-color" content="#080d16">
+  <title>MAJED — Business Group</title>
+  <style>
+    :root{
+      --bg:#080d16;--bg2:#0c1421;--panel:#111c2b;--panel2:#152235;
+      --text:#f4f7fb;--muted:#aab7c8;--line:rgba(222,234,248,.13);
+      --silver:#d6e0eb;--blue:#8ea8c4;--max:1180px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.6}
+    button{font:inherit}
+    .announcement{padding:9px 18px;text-align:center;background:#dce6f1;color:#101927;font-size:.72rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+    header{height:82px;position:sticky;top:0;z-index:20;background:rgba(8,13,22,.88);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+    .nav{height:100%;width:min(var(--max),calc(100% - 44px));margin:auto;display:flex;align-items:center;justify-content:space-between}
+    .brand{display:inline-block;color:var(--text);text-decoration:none;font-size:1.48rem;font-weight:850;letter-spacing:.22em;line-height:1}
+    .brand small{display:block;margin-top:8px;color:#aab7c8;font-size:.58rem;letter-spacing:.34em;font-weight:600}
+    .nav-right{display:flex;align-items:center;gap:14px;color:var(--muted);font-size:.76rem;letter-spacing:.12em;text-transform:uppercase}
+    .live-dot{width:7px;height:7px;border-radius:50%;background:#a9c5df;box-shadow:0 0 14px #a9c5df}
+    main{min-height:calc(100vh - 82px)}
+    .page{display:none;min-height:calc(100vh - 82px);padding:76px 0 116px;animation:enter .55s ease both}
+    .page.active{display:block}
+    @keyframes enter{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+    .wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
+    .eyebrow{display:flex;align-items:center;gap:12px;color:var(--blue);font-size:.72rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase}
+    .eyebrow:before{content:"";width:28px;height:1px;background:var(--blue)}
+    h1,h2,h3,p{margin-top:0}
+    h1{max-width:950px;margin:26px 0 24px;font-size:clamp(3.1rem,8vw,7.2rem);line-height:.98;letter-spacing:-.075em;font-weight:760}
+    h1 span{color:#9fb3ca}
+    h2{font-size:clamp(2.2rem,5vw,4.4rem);line-height:1.04;letter-spacing:-.06em;margin:18px 0}
+    h3{font-size:1.12rem;letter-spacing:-.02em;margin-bottom:9px}
+    .lead{max-width:720px;color:var(--muted);font-size:clamp(1.02rem,1.8vw,1.25rem);line-height:1.85}
+    .hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:50px;align-items:end}
+    .hero-side{border-left:1px solid var(--line);padding:12px 0 12px 28px;margin-bottom:12px}
+    .hero-side strong{display:block;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--silver);margin-bottom:10px}
+    .hero-side p{color:var(--muted);font-size:.94rem;margin:0}
+    .hero-image{height:340px;margin-top:62px;border:1px solid var(--line);border-radius:4px;overflow:hidden;position:relative;background:#142235}
+    .hero-image img{width:100%;height:100%;object-fit:cover;opacity:.72;filter:saturate(.55)}
+    .hero-image:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,13,22,.68),transparent 70%),linear-gradient(0deg,rgba(8,13,22,.35),transparent)}
+    .image-caption{position:absolute;z-index:1;left:28px;bottom:24px;color:#fff;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase}
+    .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px}
+    .stat{padding-top:17px;border-top:1px solid var(--line)}
+    .stat b{display:block;font-size:1rem;margin-bottom:5px}
+    .stat span{color:var(--muted);font-size:.85rem}
+    .split{display:grid;grid-template-columns:1fr 1fr;gap:54px;align-items:center}
+    .photo{min-height:450px;overflow:hidden;border:1px solid var(--line);border-radius:4px;background:var(--panel)}
+    .photo img{width:100%;height:100%;min-height:450px;object-fit:cover;display:block;filter:saturate(.62);opacity:.88}
+    .copy p{color:var(--muted);line-height:1.9}
+    .quote{margin-top:28px;padding:20px 24px;border-left:2px solid #9fb3ca;background:rgba(159,179,202,.07);color:#dbe5ef;font-size:1.05rem}
+    .section-intro{max-width:740px;margin-bottom:38px}
+    .section-intro p{color:var(--muted);font-size:1.03rem;line-height:1.8}
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .service{min-height:220px;padding:26px 24px;border:1px solid var(--line);background:linear-gradient(145deg,rgba(21,34,53,.9),rgba(12,20,33,.8));transition:transform .25s,border-color .25s}
+    .service:hover{transform:translateY(-4px);border-color:rgba(214,224,235,.42)}
+    .service .num{color:var(--blue);font-size:.7rem;letter-spacing:.18em;font-weight:800}
+    .service p{color:var(--muted);font-size:.91rem;line-height:1.75;margin:0}
+    .tag{display:inline-flex;border:1px solid rgba(159,179,202,.42);color:#d8e3ef;padding:6px 10px;font-size:.68rem;letter-spacing:.13em;text-transform:uppercase;margin-top:18px}
+    .departments{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+    .dept{display:flex;gap:17px;align-items:flex-start;padding:21px;border:1px solid var(--line);background:rgba(17,28,43,.65)}
+    .dept-icon{width:38px;height:38px;display:grid;place-items:center;border:1px solid #627d9a;color:#dce6f1;font-weight:800;flex:0 0 38px}
+    .dept p{color:var(--muted);font-size:.88rem;margin:0;line-height:1.7}
+    .timeline{border-top:1px solid var(--line)}
+    .step{display:grid;grid-template-columns:100px 1fr 1fr;gap:24px;padding:25px 0;border-bottom:1px solid var(--line);align-items:start}
+    .step-num{font-size:.78rem;color:var(--blue);letter-spacing:.15em;font-weight:800}
+    .step p{color:var(--muted);font-size:.91rem;margin:0}
+    .notice{margin-top:34px;padding:26px;border:1px solid rgba(159,179,202,.35);background:linear-gradient(120deg,rgba(21,34,53,.9),rgba(10,17,28,.8));display:flex;justify-content:space-between;align-items:center;gap:22px}
+    .notice strong{display:block;font-size:1.05rem;margin-bottom:4px}
+    .notice p{margin:0;color:var(--muted);font-size:.9rem}
+    .status{white-space:nowrap;border:1px solid #718ba7;padding:8px 12px;color:#dce6f1;font-size:.68rem;letter-spacing:.13em;text-transform:uppercase}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:42px}
+    .contact-panel{padding:32px;border:1px solid var(--line);background:var(--panel)}
+    .contact-panel p{color:var(--muted)}
+    .email{color:#e4edf7;font-size:clamp(1.1rem,2.4vw,1.55rem);text-decoration:none;border-bottom:1px solid #718ba7;padding-bottom:5px;overflow-wrap:anywhere}
+    .contact-note{font-size:.82rem;line-height:1.8;color:#8f9db0!important;margin-top:24px}
+    footer{border-top:1px solid var(--line);padding:26px 0 100px;color:#8f9db0;font-size:.78rem}
+    .footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    .pager{position:fixed;z-index:30;left:0;right:0;bottom:0;padding:14px 22px;background:rgba(8,13,22,.94);border-top:1px solid var(--line);backdrop-filter:blur(16px)}
+    .pager-inner{width:min(var(--max),100%);margin:auto;display:flex;align-items:center;justify-content:space-between;gap:18px}
+    .page-indicator{display:flex;align-items:center;gap:12px;color:var(--muted);font-size:.72rem;letter-spacing:.13em;text-transform:uppercase}
+    .progress{width:110px;height:2px;background:#27364a;overflow:hidden}
+    .progress span{display:block;height:100%;width:20%;background:#dce6f1;transition:width .3s}
+    .pager-controls{display:flex;gap:9px}
+    .arrow{width:46px;height:42px;border:1px solid rgba(214,224,235,.35);background:transparent;color:#edf3fa;cursor:pointer;display:grid;place-items:center;transition:.2s}
+    .arrow:hover:not(:disabled){background:#dce6f1;color:#0b1420}
+    .arrow:disabled{opacity:.28;cursor:not-allowed}
+    .arrow svg{width:18px;height:18px}
+    @media(max-width:800px){
+      header{height:72px}.page{padding:55px 0 112px;min-height:calc(100vh - 72px)}
+      .hero-grid,.split,.contact-grid{grid-template-columns:1fr;gap:28px}
+      .hero-side{border-left:0;border-top:1px solid var(--line);padding:20px 0 0}
+      .hero-image{height:260px;margin-top:36px}
+      .stats{gap:12px}.stat span{font-size:.77rem}
+      .services{grid-template-columns:repeat(2,1fr)}
+      .photo,.photo img{min-height:300px}
+      .step{grid-template-columns:55px 1fr;gap:12px}.step p:last-child{grid-column:2}
+    }
+    @media(max-width:520px){
+      .wrap,.nav{width:calc(100% - 34px)}
+      .announcement{font-size:.61rem;letter-spacing:.1em}
+      .nav-right{font-size:.61rem;gap:8px}
+      h1{font-size:clamp(2.8rem,14vw,4.4rem)}
+      .services,.departments{grid-template-columns:1fr}
+      .service{min-height:0}
+      .stats{grid-template-columns:1fr;gap:15px}
+      .notice{align-items:flex-start;flex-direction:column}
+      .pager{padding:11px 17px}
+      .progress{width:62px}
+      .page-indicator{font-size:.62rem;gap:8px}
+      .arrow{width:42px;height:40px}
+      footer{padding-bottom:92px}
+    }
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+
+    /* MAJED UI refinement */
+    :root{
+      --radius-card:18px;
+      --radius-large:24px;
+      --radius-pill:999px;
+    }
+    .announcement{border-radius:0 0 14px 14px}
+    .hero-image{border-radius:var(--radius-large);box-shadow:0 22px 60px rgba(0,0,0,.24)}
+    .photo{border-radius:var(--radius-large)}
+    .photo img{border-radius:inherit}
+    .service{
+      border-radius:var(--radius-card);
+      box-shadow:0 10px 30px rgba(0,0,0,.12);
+    }
+    .service:hover{box-shadow:0 18px 38px rgba(0,0,0,.22)}
+    .dept{
+      border-radius:16px;
+      transition:transform .22s ease,border-color .22s ease,background .22s ease;
+    }
+    .dept:hover{transform:translateY(-3px);border-color:rgba(214,224,235,.35);background:rgba(25,41,62,.82)}
+    .dept-icon{border-radius:12px}
+    .quote{border-radius:0 14px 14px 0}
+    .notice{border-radius:var(--radius-card)}
+    .status,.tag{border-radius:var(--radius-pill)}
+    .contact-panel{border-radius:var(--radius-large);box-shadow:0 14px 38px rgba(0,0,0,.14)}
+    .email{display:inline-block}
+    .arrow{border-radius:13px}
+    .progress{border-radius:var(--radius-pill)}
+    .progress span{border-radius:inherit}
+    .pager{border-radius:20px 20px 0 0}
+    a:focus-visible,button:focus-visible{
+      outline:2px solid #dce6f1;
+      outline-offset:4px;
+    }
+    @media(max-width:520px){
+      .hero-image{border-radius:18px}
+      .contact-panel{padding:25px;border-radius:20px}
+      .service{border-radius:16px}
+    }
+
+  </style>
+</head>
+<body>
+  <div class="announcement">MAJED · Proyecto en desarrollo · Construyendo los cimientos</div>
+  <header>
+    <div class="nav">
+      <a class="brand" href="#" aria-label="MAJED inicio">MAJED<small>BUSINESS GROUP</small></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page active" data-title="Inicio">
+      <div class="wrap">
+        <div class="hero-grid">
+          <div>
+            <div class="eyebrow">01 — Una nueva perspectiva</div>
+            <h1>Las ideas de hoy.<br><span>Los negocios de mañana.</span></h1>
+            <p class="lead">MAJED nace con una ambición: ayudar a transformar ideas en proyectos con dirección, identidad y futuro. Estamos dando nuestros primeros pasos y construyendo, área por área, la base de lo que queremos llegar a ser.</p>
+          </div>
+          <aside class="hero-side">
+            <strong>El comienzo de MAJED</strong>
+            <p>No somos todavía una gran estructura empresarial. Somos un proyecto en sus primeras fases, con una visión clara y ganas de crecer con sentido.</p>
+          </aside>
+        </div>
+        <div class="hero-image">
+          <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1900&q=85" alt="Espacio de trabajo contemporáneo">
+          <div class="image-caption">MAJED BUSINESS GROUP · EST. 2026 — PROYECTO EN DESARROLLO</div>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>Visión empresarial</b><span>Ideas, planificación y crecimiento.</span></div>
+          <div class="stat"><b>Enfoque digital</b><span>Creatividad, tecnología y nuevas herramientas.</span></div>
+          <div class="stat"><b>Desarrollo progresivo</b><span>Avanzar paso a paso, con bases sólidas.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page" data-title="Quiénes somos">
+      <div class="wrap split">
+        <div class="copy">
+          <div class="eyebrow">02 — Nuestra identidad</div>
+          <h2>Un punto de apoyo para quienes quieren avanzar.</h2>
+          <p>MAJED Business Group es un proyecto que aspira a acompañar a emprendedores y pequeños negocios en distintas etapas: desde ordenar una idea inicial hasta mejorar su presencia digital y desarrollar nuevas oportunidades.</p>
+          <p>Queremos combinar servicios realizados por el equipo con recursos formativos para que las personas puedan comprender mejor cómo funciona un negocio y tomar decisiones con más criterio.</p>
+          <div class="quote">No se trata solo de tener una buena idea. Se trata de darle forma, estructura y continuidad.</div>
+        </div>
+        <div class="photo">
+          <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1400&q=85" alt="Personas colaborando alrededor de una mesa de trabajo">
+        </div>
+      </div>
+    </section>
+
+    <section class="page" data-title="Qué hacemos">
+      <div class="wrap">
+        <div class="section-intro">
+          <div class="eyebrow">03 — Áreas de actividad</div>
+          <h2>Un ecosistema de soluciones para negocios.</h2>
+          <p>La visión de MAJED reúne distintas áreas que podrán trabajar juntas. Las presentamos como líneas de desarrollo: se pondrán en marcha únicamente cuando estén preparadas para ofrecer un servicio serio y bien definido.</p>
+        </div>
+        <div class="services">
+          <article class="service"><div class="num">01 / BUSINESS</div><h3>Desarrollo empresarial</h3><p>Apoyo para estructurar ideas, definir objetivos, organizar tareas y preparar los primeros pasos de un proyecto.</p><span class="tag">Área principal</span></article>
+          <article class="service"><div class="num">02 / DIGITAL</div><h3>MAJED ECOM</h3><p>Diseño y creación de páginas web, tiendas online y presencia digital para negocios.</p></article>
+          <article class="service"><div class="num">03 / BRAND</div><h3>MAJED BRANDING</h3><p>Identidad visual, nombres, conceptos de marca y recursos gráficos para proyectos.</p></article>
+          <article class="service"><div class="num">04 / MEDIA</div><h3>Marketing y comunicación</h3><p>Ideas de contenido, estrategia de redes sociales y comunicación de marca.</p></article>
+          <article class="service"><div class="num">05 / TECHNOLOGY</div><h3>MAJED CLOUD</h3><p>Exploración de herramientas digitales, inteligencia artificial y automatizaciones útiles.</p></article>
+          <article class="service"><div class="num">06 / INSIGHTS</div><h3>MAJED RESEARCH</h3><p>Investigación básica de mercado, análisis de referencias y estudio de oportunidades.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="page" data-title="Divisiones">
+      <div class="wrap">
+        <div class="section-intro">
+          <div class="eyebrow">04 — Estructura MAJED</div>
+          <h2>Una marca. Diferentes especialidades.</h2>
+          <p>Estas divisiones organizan la visión a largo plazo. No significa que todas estén operativas hoy: algunas comenzarán como servicios dentro del proyecto principal y podrán crecer con el tiempo.</p>
+        </div>
+        <div class="departments">
+          <div class="dept"><div class="dept-icon">B</div><div><h3>MAJED BUSINESS</h3><p>Área central de apoyo, planificación y desarrollo de proyectos empresariales.</p></div></div>
+          <div class="dept"><div class="dept-icon">E</div><div><h3>MAJED ECOM</h3><p>Webs, comercio electrónico y soluciones para la presencia online.</p></div></div>
+          <div class="dept"><div class="dept-icon">B</div><div><h3>MAJED BRANDING</h3><p>Identidad de marca, diseño y comunicación visual.</p></div></div>
+          <div class="dept"><div class="dept-icon">M</div><div><h3>MAJED MEDIA</h3><p>Contenido, redes sociales y comunicación digital.</p></div></div>
+          <div class="dept"><div class="dept-icon">C</div><div><h3>MAJED CLOUD</h3><p>Herramientas tecnológicas, IA y automatización.</p></div></div>
+          <div class="dept"><div class="dept-icon">R</div><div><h3>MAJED RESEARCH</h3><p>Investigación, análisis de mercado y detección de oportunidades.</p></div></div>
+          <div class="dept"><div class="dept-icon">A</div><div><h3>MAJED ACADEMY</h3><p>Futura formación online y presencial sobre emprendimiento y gestión.</p></div></div>
+          <div class="dept"><div class="dept-icon">I</div><div><h3>MAJED INTERNATIONAL</h3><p>Visión de expansión y colaboración con proyectos de otros mercados.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page" data-title="Formación">
+      <div class="wrap split">
+        <div class="copy">
+          <div class="eyebrow">05 — Conocimiento y formación</div>
+          <h2>Aprender a construir un negocio también forma parte del camino.</h2>
+          <p>Una de las líneas futuras de MAJED será una propuesta formativa para personas interesadas en emprender. La idea es desarrollar clases virtuales y, cuando sea posible, encuentros presenciales.</p>
+          <p>Los contenidos podrían abordar planificación, organización, marca, comunicación, herramientas digitales y fundamentos de gestión empresarial.</p>
+          <p>También se contempla un proceso de orientación inicial para conocer los objetivos de cada participante y valorar qué formación puede encajar mejor.</p>
+          <span class="tag">Propuesta futura · En diseño</span>
+        </div>
+        <div class="photo">
+          <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1400&q=85" alt="Equipo trabajando y compartiendo conocimientos">
+        </div>
+      </div>
+    </section>
+
+    <section class="page" data-title="Nuestro comienzo">
+      <div class="wrap">
+        <div class="section-intro">
+          <div class="eyebrow">06 — El comienzo</div>
+          <h2>Estamos construyendo los cimientos.</h2>
+          <p>MAJED se encuentra en una fase inicial. Antes de crecer, queremos definir bien qué hacemos, cómo lo hacemos y qué podemos ofrecer de forma responsable.</p>
+        </div>
+        <div class="timeline">
+          <div class="step"><div class="step-num">FASE 01</div><div><h3>Definir la identidad</h3></div><p>Nombre, imagen, propósito, estructura y presencia digital.</p></div>
+          <div class="step"><div class="step-num">FASE 02</div><div><h3>Preparar los primeros servicios</h3></div><p>Elegir qué soluciones podemos desarrollar con calidad y establecer procesos claros.</p></div>
+          <div class="step"><div class="step-num">FASE 03</div><div><h3>Crear recursos y contenidos</h3></div><p>Compartir ideas, aprendizajes y materiales útiles para personas interesadas en emprender.</p></div>
+          <div class="step"><div class="step-num">FASE 04</div><div><h3>Crecer de forma sostenible</h3></div><p>Ampliar áreas y colaboraciones cuando existan experiencia, recursos y capacidad para hacerlo.</p></div>
+        </div>
+        <div class="notice">
+          <div><strong>Estado actual: proyecto en desarrollo</strong>
