@@ -157,6 +157,196 @@
       .service{border-radius:16px}
     }
 
+
+/* Responsive layout: móvil, tablet, portátil y escritorio */
+html,body{width:100%;min-width:320px;overflow-x:hidden}
+body{-webkit-text-size-adjust:100%}
+img{max-width:100%}
+.wrap,.nav,.pager-inner{min-width:0}
+.hero-grid>*,.split>*,.contact-grid>*,.services>*,.departments>*,.step>*{min-width:0}
+h1,h2,h3,p,a,.image-caption,.page-indicator{overflow-wrap:anywhere}
+.hero-image img,.photo img{display:block}
+.page,main{min-height:calc(100svh - 82px)}
+.pager{padding-bottom:max(14px,env(safe-area-inset-bottom))}
+.pager-inner{width:min(var(--max),100%)}
+.page-indicator{min-width:0}
+.page-indicator>span:first-child{white-space:nowrap}
+.progress{flex:0 0 110px}
+@media(max-width:1024px){
+ :root{--max:920px}
+ .page{padding-top:62px}
+ .hero-grid{gap:32px}
+ .hero-image{height:310px}
+ .services{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .split{gap:34px}
+}
+@media(max-width:800px){
+ .page,main{min-height:calc(100svh - 72px)}
+ .hero-grid,.split,.contact-grid{grid-template-columns:minmax(0,1fr)}
+ .hero-side{margin:0}
+ .photo{min-height:clamp(230px,48vw,360px)}
+ .photo img{min-height:inherit}
+ .departments{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .contact-grid{gap:18px}
+ .contact-panel{padding:clamp(22px,4vw,32px)}
+}
+@media(max-width:600px){
+ .announcement{padding:9px 14px;line-height:1.45}
+ header{height:68px}
+ .nav,.wrap{width:calc(100% - 32px)}
+ .brand{font-size:1.32rem}
+ .brand small{font-size:.52rem}
+ .page{padding:42px 0 105px}
+ h1{font-size:clamp(2.65rem,12.5vw,4.2rem);line-height:1.02;letter-spacing:-.065em}
+ h2{font-size:clamp(2rem,9vw,3rem)}
+ .lead{font-size:1rem;line-height:1.72}
+ .hero-image{height:clamp(190px,55vw,280px);margin-top:28px}
+ .image-caption{left:16px;right:16px;bottom:16px;font-size:.58rem;line-height:1.5}
+ .stats,.services,.departments{grid-template-columns:minmax(0,1fr)}
+ .stats{gap:13px}
+ .service{min-height:0;padding:22px}
+ .dept{padding:18px}
+ .step{grid-template-columns:64px minmax(0,1fr);gap:10px 14px}
+ .step p:last-child{grid-column:2}
+ .notice{padding:20px}
+ .status{white-space:normal}
+ .quote{padding:17px 18px;font-size:.98rem}
+ .photo,.photo img{min-height:230px}
+ .pager{padding:10px 16px max(10px,env(safe-area-inset-bottom))}
+ .pager-inner{gap:10px}
+ .page-indicator{gap:7px;font-size:.59rem;letter-spacing:.08em}
+ .page-indicator>span:first-child{white-space:normal;line-height:1.25}
+ .progress{flex-basis:54px;width:54px}
+ .pager-controls{gap:7px;flex:0 0 auto}
+ .arrow{width:42px;height:40px}
+ footer{padding:24px 0 105px}
+ .footer-row{flex-direction:column;gap:12px}
+}
+@media(max-width:360px){
+ .nav,.wrap{width:calc(100% - 26px)}
+ .announcement{font-size:.55rem;letter-spacing:.07em}
+ .page-indicator{font-size:.55rem}
+ .progress{display:none}
+ .arrow{width:38px;height:38px}
+ .pager{padding-left:13px;padding-right:13px}
+ .contact-panel{padding:19px}
+}
+@media(max-height:520px) and (orientation:landscape){
+ .page{padding-top:30px;padding-bottom:105px}
+ .hero-image{height:210px;margin-top:24px}
+ .pager{padding-top:8px;padding-bottom:8px}
+}
+@media(hover:none){
+ .service:hover,.dept:hover{transform:none}
+}
+
+  </style>
+</head>
+<body>
+  <div class="announcement">MAJED · Proyecto en desarrollo · Construyendo los cimientos</div>
+  <header>
+    <div class="nav">
+      <a class="brand" href="#" aria-label="MAJED inicio">MAJED<small>BUSINESS GROUP</small></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page active" data-title="Inicio">
+      <div class="wrap">
+        <div class="hero-grid">
+          <div>
+            <div class="eyebrow">01 — Una nueva perspectiva</div>
+            <h1>Las ideas de hoy.<br><span>Los negocios de mañana.</span></h1>
+            <p class="lead">MAJED nace con una ambición: ayudar a transformar ideas en proyectos con dirección, identidad y futuro. Estamos dando nuestros primeros pasos y construyendo, área por área, la base de lo que queremos llegar a ser.</p>
+          </div>
+          <aside class="hero-side">
+            <strong>El comienzo de MAJED</strong>
+            <p>No somos todavía una gran estructura empresarial. Somos un proyecto en sus primeras fases, con una visión clara y ganas de crecer con sentido.</p>
+          </aside>
+        </div>
+        <div class="hero-image">
+          <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1900&q=85" alt="Espacio de trabajo contemporáneo">
+          <div class="image-caption">MAJED BUSINESS GROUP · EST. 2026 — PROYECTO EN DESARROLLO</div>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>Visión empresarial</b><span>Ideas, planificación y crecimiento.</span></div>
+          <div class="stat"><b>Enfoque digital</b><span>Creatividad, tecnología y nuevas herramientas.</span></div>
+          <div class="stat"><b>Desarrollo progresivo</b><span>Avanzar paso a paso, con bases sólidas.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page" data-title="Quiénes somos">
+      <div class="wrap split">
+        <div class="copy">
+          <div class="eyebrow">02 — Nuestra identidad</div>
+          <h2>Un punto de apoyo para quienes quieren avanzar.</h2>
+          <p>MAJED Business Group es un proyecto que aspira a acompañar a emprendedores y pequeños negocios en distintas etapas: desde ordenar una idea inicial hasta mejorar su presencia digital y desarrollar nuevas oportunidades.</p>
+          <p>Queremos combinar servicios realizados por el equipo con recursos formativos para que las personas puedan comprender mejor cómo funciona un negocio y tomar decisiones con más criterio.</p>
+          <div class="quote">No se trata solo de tener una buena idea. Se trata de darle forma, estructura y continuidad.</div>
+        </div>
+        <div class="photo">
+          <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1400&q=85" alt="Personas colaborando alrededor de una mesa de trabajo">
+        </div>
+      </div>
+    </section>
+
+    <section class="page" data-title="Qué hacemos">
+      <div class="wrap">
+        <div class="section-intro">
+          <div class="eyebrow">03 — Áreas de actividad</div>
+          <h2>Un ecosistema de soluciones para negocios.</h2>
+          <p>La visión de MAJED reúne distintas áreas que podrán trabajar juntas. Las presentamos como líneas de desarrollo: se pondrán en marcha únicamente cuando estén preparadas para ofrecer un servicio serio y bien definido.</p>
+        </div>
+        <div class="services">
+          <article class="service"><div class="num">01 / BUSINESS</div><h3>Desarrollo empresarial</h3><p>Apoyo para estructurar ideas, definir objetivos, organizar tareas y preparar los primeros pasos de un proyecto.</p><span class="tag">Área principal</span></article>
+          <article class="service"><div class="num">02 / DIGITAL</div><h3>MAJED ECOM</h3><p>Diseño y creación de páginas web, tiendas online y presencia digital para negocios.</p></article>
+          <article class="service"><div class="num">03 / BRAND</div><h3>MAJED BRANDING</h3><p>Identidad visual, nombres, conceptos de marca y recursos gráficos para proyectos.</p></article>
+          <article class="service"><div class="num">04 / MEDIA</div><h3>Marketing y comunicación</h3><p>Ideas de contenido, estrategia de redes sociales y comunicación de marca.</p></article>
+          <article class="service"><div class="num">05 / TECHNOLOGY</div><h3>MAJED CLOUD</h3><p>Exploración de herramientas digitales, inteligencia artificial y automatizaciones útiles.</p></article>
+          <article class="service"><div class="num">06 / INSIGHTS</div><h3>MAJED RESEARCH</h3><p>Investigación básica de mercado, análisis de referencias y estudio de oportunidades.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="page" data-title="Divisiones">
+      <div class="wrap">
+        <div class="section-intro">
+          <div class="eyebrow">04 — Estructura MAJED</div>
+          <h2>Una marca. Diferentes especialidades.</h2>
+          <p>Estas divisiones organizan la visión a largo plazo. No significa que todas estén operativas hoy: algunas comenzarán como servicios dentro del proyecto principal y podrán crecer con el tiempo.</p>
+        </div>
+        <div class="departments">
+          <div class="dept"><div class="dept-icon">B</div><div><h3>MAJED BUSINESS</h3><p>Área central de apoyo, planificación y desarrollo de proyectos empresariales.</p></div></div>
+          <div class="dept"><div class="dept-icon">E</div><div><h3>MAJED ECOM</h3><p>Webs, comercio electrónico y soluciones para la presencia online.</p></div></div>
+          <div class="dept"><div class="dept-icon">B</div><div><h3>MAJED BRANDING</h3><p>Identidad de marca, diseño y comunicación visual.</p></div></div>
+          <div class="dept"><div class="dept-icon">M</div><div><h3>MAJED MEDIA</h3><p>Contenido, redes sociales y comunicación digital.</p></div></div>
+          <div class="dept"><div class="dept-icon">C</div><div><h3>MAJED CLOUD</h3><p>Herramientas tecnológicas,38px rgba(0,0,0,.22)}
+    .dept{
+      border-radius:16px;
+      transition:transform .22s ease,border-color .22s ease,background .22s ease;
+    }
+    .dept:hover{transform:translateY(-3px);border-color:rgba(214,224,235,.35);background:rgba(25,41,62,.82)}
+    .dept-icon{border-radius:12px}
+    .quote{border-radius:0 14px 14px 0}
+    .notice{border-radius:var(--radius-card)}
+    .status,.tag{border-radius:var(--radius-pill)}
+    .contact-panel{border-radius:var(--radius-large);box-shadow:0 14px 38px rgba(0,0,0,.14)}
+    .email{display:inline-block}
+    .arrow{border-radius:13px}
+    .progress{border-radius:var(--radius-pill)}
+    .progress span{border-radius:inherit}
+    .pager{border-radius:20px 20px 0 0}
+    a:focus-visible,button:focus-visible{
+      outline:2px solid #dce6f1;
+      outline-offset:4px;
+    }
+    @media(max-width:520px){
+      .hero-image{border-radius:18px}
+      .contact-panel{padding:25px;border-radius:20px}
+      .service{border-radius:16px}
+    }
+
   </style>
 </head>
 <body>
