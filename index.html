@@ -1,266 +1,133 @@
 <!DOCTYPE html>
-<html lang="en">
-<head><style data-metaai-safe-area>:root { scroll-padding-top: var(--safe-area-scroll-padding-top, 0px); }
-[data-safe-area-inset-root]::before {
-  background: inherit;
-  content: "";
-  height: var(--safe-area-inset-top, 0px);
-  inset: 0 0 auto;
-  pointer-events: none;
-  position: fixed;
-  z-index: 2147483647;
+<html lang="es"><head><style>
+@font-face {
+  font-family: "Optimistic";
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url("/fonts/OptimisticAI_VF_Optimized.woff2") format("woff2");
 }
-</style><script data-metaai-safe-area-runtime>// (c) Meta Platforms, Inc. and affiliates. Confidential and proprietary.
+@font-face {
+  font-family: "Optimistic Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/OptimisticMono_W_TextRegular.woff2") format("woff2");
+}
+:where(html) {
+  font-family: "Optimistic", system-ui, sans-serif;
+}
+:where(code, pre, kbd, samp) {
+  font-family: "Optimistic Mono", ui-monospace, monospace;
+}
+</style><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MAJED — Construimos negocios. Impulsamos el futuro.</title>
+<meta name="description" content="MAJED ayuda a desarrollar ideas, impulsar negocios y crear nuevas oportunidades mediante estrategia, innovación y tecnología.">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,sans-serif;color:#071426;background:#fff;line-height:1.6}h1,h2,h3{font-family:Manrope,sans-serif;line-height:1.1;margin:0 0 14px}a{color:inherit;text-decoration:none}.wrap{max-width:1180px;margin:auto;padding:0 22px}
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.95);backdrop-filter:blur(10px);border-bottom:1px solid #e6e9ee}.nav{display:flex;align-items:center;justify-content:space-between;height:72px}.logo{font-family:Manrope;font-weight:800;font-size:26px;letter-spacing:2px}.logo span{color:#3978C6}.navlinks{display:flex;gap:22px;font-weight:600;font-size:14px}.btn{display:inline-block;background:#3978C6;color:#fff;padding:13px 22px;border-radius:999px;font-weight:700;border:0;cursor:pointer}.btn2{background:#071426}.btn-ghost{background:transparent;color:#071426;border:1px solid #d7dde6}.hero{background:#071426;color:#fff;padding:88px 0 70px;overflow:hidden}.hero h1{font-size:clamp(38px,6vw,72px);max-width:900px}.hero h1 em{color:#7fb0ff;font-style:normal}.hero p{max-width:720px;color:#c6d2e3;font-size:18px}.hero-btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.badge{display:inline-block;border:1px solid #2b4a73;padding:7px 12px;border-radius:999px;font-size:13px;color:#bcd0ea;margin-bottom:20px}
+section{padding:78px 0}.light{background:#F1F3F6}.kicker{color:#3978C6;font-weight:800;letter-spacing:2px;font-size:13px;text-transform:uppercase}.big{font-size:clamp(30px,4vw,48px);max-width:820px}.lead{max-width:760px;color:#52606f;font-size:17px}.grid{display:grid;gap:18px;margin-top:36px}.g3{grid-template-columns:repeat(3,1fr)}.g5{grid-template-columns:repeat(3,1fr)}.card{background:#fff;border:1px solid #e2e7ee;border-radius:22px;padding:26px;box-shadow:0 8px 30px rgba(7,20,38,.05)}.card:hover{transform:translateY(-4px);transition:.25s}.icon{width:52px;height:52px;border-radius:14px;background:#eaf2ff;display:grid;place-items:center;font-size:24px;margin-bottom:16px}.ph{border:1px dashed #9fb0c6;border-radius:22px;background:#e9eef5;min-height:260px;display:grid;place-items:center;text-align:center;padding:20px;color:#5b6b7f}.ph b{display:block;color:#071426}.dark{background:#080D16;color:#fff}.dark .card{background:#101c2e;border-color:#24344d;color:#fff}.dark .lead{color:#c6d2e3}
+input,select,textarea{width:100%;padding:13px;border:1px solid #d7dde6;border-radius:12px;font-family:inherit;margin:6px 0 14px}label{font-weight:600;font-size:14px}.ok{background:#e6f7ec;border:1px solid #9ad9b0;padding:14px;border-radius:12px;display:none}footer{background:#071426;color:#c6d2e3;padding:50px 0}.fgrid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px}.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}.num{font-size:34px;font-weight:800;color:#3978C6}
+@media(max-width:850px){.g3,.g5,.steps,.fgrid{grid-template-columns:1fr}.navlinks{display:none}.hero{padding:56px 0}}
+</style></head><body>
+<header><div class="wrap nav"><a class="logo" href="#">MAJED<span>.</span></a><nav class="navlinks"><a href="#inicio">Inicio</a><a href="#empresa">Empresa</a><a href="#servicios">Servicios</a><a href="#divisiones">Divisiones</a><a href="#academy">Academy</a><a href="#contacto">Contacto</a></nav><a class="btn" href="#contacto">Hablemos</a></div></header>
+<main id="inicio">
+<section class="hero"><div class="wrap"><div class="badge">Grupo empresarial · Desarrollo de negocios</div><h1>Construimos negocios.<br><em>Impulsamos el futuro.</em></h1><p>En MAJED ayudamos a desarrollar ideas, impulsar negocios y crear nuevas oportunidades mediante estrategia, innovación y tecnología.</p><div class="hero-btns"><a class="btn" href="#empresa">Descubre MAJED</a><a class="btn btn-ghost" style="color:#fff;border-color:#fff" href="#contacto">Contactar</a></div><div style="margin-top:36px" class="ph"><div>🖼️<b>Imagen corporativa de MAJED</b>Espacio reservado para la fotografía definitiva</div></div></div></section>
 
-(() => {
-  const params = new URLSearchParams(window.location.search);
-  const rawInset = params.get('top_inset_px');
-  const parsedInset = rawInset !== null && /^\d+$/.test(rawInset)
-    ? Number(rawInset)
-    : 0;
-  const topInset = params.get('has_top_banner') === '1'
-    ? Math.min(parsedInset, 256)
-    : 0;
-  document.documentElement.style.setProperty('--safe-area-inset-top', `${topInset}px`);
-  document.documentElement.style.setProperty('--safe-area-scroll-padding-top', `${topInset}px`);
+<section id="empresa"><div class="wrap"><div class="kicker">Sobre MAJED</div><h2 class="big">Más que una empresa. Una visión de crecimiento.</h2><p class="lead">MAJED es un proyecto empresarial que busca conectar ideas, conocimiento, tecnología y oportunidades para impulsar el desarrollo de negocios. Transformamos ideas en oportunidades y oportunidades en proyectos con futuro.</p><div class="grid g3">
+<div class="card"><div class="icon">🚀</div><h3>Desarrollo</h3><p>Ayudar a transformar ideas en proyectos.</p></div>
+<div class="card"><div class="icon">🎯</div><h3>Estrategia</h3><p>Estudiar cada negocio y sus necesidades.</p></div>
+<div class="card"><div class="icon">💡</div><h3>Innovación</h3><p>Incorporar nuevas tecnologías y soluciones.</p></div>
+<div class="card"><div class="icon">🤝</div><h3>Colaboración</h3><p>Trabajar junto a las personas que impulsan cada proyecto.</p></div>
+<div class="card"><div class="icon">📈</div><h3>Evolución</h3><p>Acompañar los procesos de crecimiento.</p></div>
+<div class="ph"><div>🖼️<b>Fotografía de desarrollo empresarial</b>Espacio reservado</div></div></div></div></section>
 
-  function observeNavigation() {
-    const root = document.getElementById('root');
-    if (root === null) return;
-    const observed = new Set();
-    let scheduled = false;
+<section id="servicios" class="light"><div class="wrap"><div class="kicker">Qué hacemos</div><h2 class="big">Acompañamos cada etapa del crecimiento.</h2><div class="grid g3">
+<div class="card"><h3>Personas que quieren emprender</h3><p>Orientación para convertir una idea en un proyecto con estructura.</p><a href="#contacto" data-tipo="emprender"><b>Conocer más →</b></a></div>
+<div class="card"><h3>Negocios que están empezando</h3><p>Acompañamiento en los primeros pasos y organización del proyecto.</p><a href="#contacto" data-tipo="emprender"><b>Conocer más →</b></a></div>
+<div class="card"><h3>Empresas que quieren mejorar</h3><p>Análisis, mejora de procesos e identificación de oportunidades.</p><a href="#contacto" data-tipo="emprender"><b>Conocer más →</b></a></div>
+<div class="card"><h3>Proyectos que necesitan digitalización</h3><p>Presencia online, herramientas digitales y tecnología.</p><a href="#contacto" data-tipo="emprender"><b>Conocer más →</b></a></div>
+<div class="card"><h3>Negocios que buscan nuevas oportunidades</h3><p>Nuevas vías de crecimiento y evolución del negocio.</p><a href="#contacto" data-tipo="emprender"><b>Conocer más →</b></a></div>
+<div class="ph"><div>🖼️<b>Imagen de proyectos empresariales</b>Espacio reservado</div></div></div></div></section>
 
-    function syncScrollPadding() {
-      const elements = new Set(root.querySelectorAll('[data-safe-area-sticky-top]'));
-      for (const element of observed) {
-        if (!elements.has(element)) {
-          resizeObserver.unobserve(element);
-          observed.delete(element);
-        }
-      }
-      for (const element of elements) {
-        if (!observed.has(element)) {
-          resizeObserver.observe(element);
-          observed.add(element);
-        }
-      }
-      let padding = topInset;
-      for (const element of elements) {
-        const style = window.getComputedStyle(element);
-        if (style.position !== 'sticky' && style.position !== 'fixed') continue;
-        const top = Number.parseFloat(style.top);
-        if (Number.isFinite(top)) {
-          padding = Math.max(padding, top + element.getBoundingClientRect().height);
-        }
-      }
-      document.documentElement.style.setProperty(
-        '--safe-area-scroll-padding-top', `${Math.ceil(padding)}px`,
-      );
-    }
+<section id="divisiones"><div class="wrap"><div class="kicker">Divisiones</div><h2 class="big">Una estructura pensada para crecer.</h2><p class="lead">Estructura y visión futura de MAJED. Las divisiones se desarrollan de forma progresiva.</p><div class="grid g3">
+<div class="card"><h3>MAJED Business</h3><p>Desarrollo empresarial, análisis y acompañamiento de negocios.</p></div>
+<div class="card"><h3>MAJED Digital</h3><p>Digitalización, páginas web y soluciones digitales.</p></div>
+<div class="card"><h3>MAJED AI</h3><p>Inteligencia artificial, automatización y nuevas tecnologías.</p></div>
+<div class="card"><h3>MAJED Academy</h3><p>Formación, aprendizaje y desarrollo de habilidades empresariales.</p></div>
+<div class="card"><h3>MAJED Media</h3><p>Comunicación, contenido y presencia digital.</p></div>
+<div class="card"><h3>MAJED Ecom</h3><p>Comercio electrónico y desarrollo de proyectos de venta online.</p></div>
+<div class="card"><h3>MAJED Branding</h3><p>Identidad corporativa, posicionamiento y desarrollo de marcas.</p></div>
+<div class="card"><h3>MAJED Ventures</h3><p>Exploración y desarrollo de nuevos proyectos empresariales.</p></div>
+<div class="card"><h3>MAJED International</h3><p>Visión y oportunidades de expansión internacional.</p></div></div></div></section>
 
-    function scheduleUpdate() {
-      if (scheduled) return;
-      scheduled = true;
-      queueMicrotask(() => {
-        scheduled = false;
-        syncScrollPadding();
-      });
-    }
+<section class="dark"><div class="wrap"><div class="kicker">MAJED Business</div><h2 class="big">Tu negocio no tiene que crecer solo.</h2><p class="lead">Acompañamos a emprendedores y negocios en sus primeros pasos, ayudándoles a organizar sus ideas, analizar sus necesidades y encontrar soluciones para avanzar.</p><div class="grid g3"><div class="card"><h3>1. Creación de negocios</h3><p>Desarrollo inicial de ideas · Organización del proyecto · Orientación empresarial · Planificación de los primeros pasos.</p></div><div class="card"><h3>2. Desarrollo empresarial</h3><p>Análisis de necesidades · Organización y mejora de procesos · Identificación de oportunidades · Acompañamiento del negocio.</p></div><div class="card"><h3>3. Transformación digital</h3><p>Presencia online · Desarrollo de páginas web · Herramientas digitales · Automatización y tecnología.</p></div></div><br><a class="btn" href="#contacto" data-tipo="mejorar">Quiero desarrollar mi negocio</a></div></section>
 
-    const resizeObserver = new ResizeObserver(scheduleUpdate);
-    const mutationObserver = new MutationObserver(scheduleUpdate);
-    mutationObserver.observe(root, {
-      attributeFilter: ['class', 'data-safe-area-sticky-top', 'hidden', 'style'],
-      attributes: true,
-      childList: true,
-      subtree: true,
+<section id="academy"><div class="wrap"><div class="kicker">MAJED Academy</div><h2 class="big">El conocimiento también impulsa negocios.</h2><p class="lead">MAJED Academy nace con la intención de acercar conocimientos empresariales, tecnológicos y prácticos a personas que quieren aprender, emprender y desarrollar nuevas capacidades.</p><div class="grid g3"><div class="card"><h3>Clases online</h3></div><div class="card"><h3>Clases presenciales</h3></div><div class="card"><h3>Formación empresarial</h3></div><div class="card"><h3>Formación digital</h3></div><div class="card"><h3>Aprendizaje práctico</h3></div><div class="card"><h3>Programas de acompañamiento</h3></div></div><p style="margin-top:18px;color:#52606f">Sin cursos, profesores ni títulos oficiales publicados por el momento.</p></div></section>
+
+<section class="light"><div class="wrap"><div class="kicker">Cómo trabajamos</div><h2 class="big">Cada proyecto comienza con una conversación.</h2><div class="grid steps"><div class="card"><div class="num">01</div><h3>Escuchamos</h3><p>Conocemos la idea, el negocio y sus objetivos.</p></div><div class="card"><div class="num">02</div><h3>Analizamos</h3><p>Estudiamos las necesidades y posibilidades del proyecto.</p></div><div class="card"><div class="num">03</div><h3>Planificamos</h3><p>Diseñamos una propuesta adaptada a cada situación.</p></div><div class="card"><div class="num">04</div><h3>Desarrollamos</h3><p>Trabajamos en las soluciones acordadas.</p></div><div class="card"><div class="num">05</div><h3>Evolucionamos</h3><p>Buscamos mejorar y acompañar el crecimiento.</p></div></div></div></section>
+
+<section id="contacto"><div class="wrap"><div class="kicker">Contacto</div><h2 class="big">¿Tienes una idea? Hablemos.</h2><p class="lead">Cuéntanos qué tienes en mente. En MAJED queremos conocer nuevos proyectos, ideas y oportunidades de colaboración.</p>
+<form id="form" style="max-width:720px;margin-top:30px;background:#fff;border:1px solid #e2e7ee;border-radius:22px;padding:26px">
+<label>Nombre *</label><input id="nombre" required placeholder="Tu nombre">
+<label>Correo electrónico *</label><input id="email" type="email" required placeholder="tu@correo.com">
+<label>Nombre del negocio (opcional)</label><input placeholder="Tu negocio">
+<label for="tipo">Tipo de consulta *</label>
+<select id="tipo" name="tipo" required style="cursor:pointer;appearance:auto;-webkit-appearance:menulist">
+<option value="" disabled selected>— Elige el tipo de consulta —</option>
+<option value="emprender">Quiero emprender</option>
+<option value="empieza">Mi negocio está empezando</option>
+<option value="mejorar">Quiero mejorar mi empresa</option>
+<option value="digital">Digitalización / Web</option>
+<option value="academy">MAJED Academy</option>
+<option value="colaboracion">Colaboración</option>
+<option value="otros">Otros</option>
+</select>
+<div id="otros-box" style="display:none">
+<label for="otros-texto">¿Qué tipo de consulta es? *</label>
+<input id="otros-texto" placeholder="Ej: Quiero crear una tienda online, una marca...">
+</div>
+<small id="tipo-error" style="color:#c0392b;display:none">Elige un tipo de consulta.</small>
+<p style="font-size:13px;color:#52606f;margin:-6px 0 14px">Pulsa el desplegable para ver todas las opciones. Si ninguna encaja, elige <b>Otros</b> y escríbelo.</p>
+<label>Mensaje *</label><textarea id="msg" required rows="5" placeholder="Cuéntanos tu idea..."></textarea>
+<label><input type="checkbox" id="priv" style="width:auto"> Acepto la política de privacidad *</label>
+<div id="ok" class="ok">✅ Consulta recibida. Gracias por escribir a MAJED. Te contactaremos cuando los canales oficiales estén activos.</div>
+<button class="btn" type="submit">Enviar consulta</button>
+</form></div></section>
+</main>
+<footer><div class="wrap fgrid"><div><div class="logo" style="color:#fff">MAJED<span>.</span></div><p>Construimos negocios. Impulsamos el futuro.</p></div><div><b>Navegación</b><br><a href="#empresa">Empresa</a><br><a href="#servicios">Servicios</a><br><a href="#divisiones">Divisiones</a><br><a href="#academy">Academy</a></div><div><b>Legal</b><br>Política de privacidad<br>Aviso legal<br>Política de cookies<br><br>© 2026 MAJED</div></div></footer>
+<script>
+(function(){
+  var tipo=document.getElementById('tipo');
+  var form=document.getElementById('form');
+  var ok=document.getElementById('ok');
+  var tipoErr=document.getElementById('tipo-error');
+  // Preseleccionar tipo al pulsar botones / tarjetas
+  document.querySelectorAll('[data-tipo]').forEach(function(el){
+    el.addEventListener('click',function(){
+      if(tipo){ tipo.value=el.getAttribute('data-tipo'); tipoErr.style.display='none'; }
     });
-    window.addEventListener('resize', scheduleUpdate);
-    scheduleUpdate();
-  }
-
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', observeNavigation, {once: true});
-  } else {
-    observeNavigation();
-  }
+  });
+  var otrosBox=document.getElementById('otros-box');
+  var otrosTexto=document.getElementById('otros-texto');
+  function actualizarOtros(){ var esOtros = tipo.value==='otros'; if(otrosBox) otrosBox.style.display = esOtros ? 'block':'none'; if(otrosTexto) otrosTexto.required = esOtros; if(!esOtros && otrosTexto) otrosTexto.value=''; }
+  if(tipo){ tipo.addEventListener('change',function(){ tipoErr.style.display = tipo.value ? 'none':'block'; actualizarOtros(); }); }
+  if(form){ form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var valid=true;
+    if(!tipo.value){ tipoErr.style.display='block'; valid=false; }
+    if(!document.getElementById('priv').checked){ alert('Acepta la política de privacidad para enviar la consulta.'); valid=false; }
+    if(!valid) return;
+    ok.style.display='block';
+    var tipoTexto = tipo.value==='otros' ? ('Otros: ' + otrosTexto.value.trim()) : tipo.options[tipo.selectedIndex].text; ok.textContent='✅ Consulta recibida. Tipo: '+tipoTexto+'. Gracias por escribir a MAJED.';
+    ok.scrollIntoView({behavior:'smooth',block:'center'});
+    form.reset();
+    tipo.value=''; actualizarOtros();
+  });}
 })();
-</script><script data-metaai-records-guard>// (c) Meta Platforms, Inc. and affiliates. Confidential and proprietary.
-
-// When the records API rejects a write because the app is at its record
-// limit, this page answers the next writes itself with the same rejection.
-// The answers come after a delay, under an exponential backoff, and one probe
-// write goes to the network per backoff window. A new record that the API
-// accepts, or a delete that removes a record, ends the backoff. The backoff
-// also ends when a write comes 60 s or more after the last window, and no probe
-// from the last 60 s is in flight. The state is in memory only.
-//
-// The compiled-HTML contract checks (`stateful_crud_contract.rs` and
-// `stateful_hosted_release.rs`) read this file as part of the app. So it must
-// not contain a quoted records action, a browser storage API, the JSON request
-// header or encoder, a quoted POST method, a collection argument, or a name
-// bound to a quoted word. It must also not call a network function with a
-// quoted URL.
-(() => {
-  const nativeFetch = window.fetch;
-  if (typeof nativeFetch !== 'function') return;
-  const NativeRequest = window.Request;
-  const NativeResponse = window.Response;
-  const NativeURL = window.URL;
-  const NativePromise = window.Promise;
-  const parseJson = JSON.parse;
-  const reflectApply = Reflect.apply;
-  const startTimer = window.setTimeout.bind(window);
-  const stopTimer = window.clearTimeout.bind(window);
-  const monotonicNow = window.performance.now.bind(window.performance);
-
-  const CAPACITY_STATUS = 409;
-  const CAPACITY_BODY = '{"error":"artifact record limit reached"}';
-  const FIRST_WINDOW_MS = 1000;
-  const MAX_WINDOW_MS = 60000;
-  const LOCAL_ANSWER_DELAY_MS = 500;
-  const MAX_TRACKED_RECORDS = 2048;
-  const actionName = operation => ['records', operation].join('.');
-  const CREATE = actionName('create');
-  const PUT = actionName('put');
-  const GET = actionName('get');
-  const LIST = actionName('list');
-  const DELETE = actionName('delete');
-  const OBSERVED_ACTIONS = [CREATE, PUT, GET, LIST, DELETE];
-  const POST_METHOD = ['PO', 'ST'].join('');
-  const LOCAL_HEADERS = [
-    [['content', 'type'].join('-'), ['application', 'json'].join('/') + '; charset=utf-8'],
-    ['cache-control', 'no-store'],
-    ['x-metaai-records-guard', 'capacity'],
-  ];
-
-  // `epoch` changes when a window opens or closes. A rejected or accepted write
-  // that was sent in an earlier epoch does not change the window, so the writes
-  // that were in flight when the limit was reached count as one rejection.
-  let streak = 0;
-  let windowEndsAt = 0;
-  let epoch = 0;
-  let activeProbe = null;
-  const knownIds = new Set();
-  const knownKeys = new Map();
-
-  function recordKey(collection, value) {
-    return `${collection}\n${value}`;
-  }
-
-  function rememberId(collection, id) {
-    if (typeof id !== 'string') return;
-    const key = recordKey(collection, id);
-    knownIds.delete(key);
-    knownIds.add(key);
-    if (knownIds.size > MAX_TRACKED_RECORDS) knownIds.delete(knownIds.values().next().value);
-  }
-
-  // `savedId` is null when the outcome of the write is unknown. Then the key
-  // keeps the id that an earlier answer saved.
-  function rememberIdempotencyKey(collection, idempotencyKey, savedId) {
-    if (typeof idempotencyKey !== 'string') return;
-    const key = recordKey(collection, idempotencyKey);
-    const id = savedId ?? knownKeys.get(key) ?? null;
-    knownKeys.delete(key);
-    knownKeys.set(key, id);
-    if (knownKeys.size > MAX_TRACKED_RECORDS) knownKeys.delete(knownKeys.keys().next().value);
-  }
-
-  function forgetRecord(savedId) {
-    knownIds.delete(savedId);
-    for (const [idempotencyKey, keySavedId] of knownKeys) {
-      if (keySavedId === savedId) knownKeys.delete(idempotencyKey);
-    }
-  }
-
-  function forgetId(collection, id) {
-    if (typeof id === 'string') forgetRecord(recordKey(collection, id));
-  }
-
-  function targetsActions(input, init) {
-    const isRequest = input instanceof NativeRequest;
-    const method = init?.method ?? (isRequest ? input.method : 'GET');
-    if (String(method).toUpperCase() !== POST_METHOD) return false;
-    const base = window.location.href;
-    const url = isRequest ? input.url : String(input);
-    return new NativeURL(url, base).href === new NativeURL('actions', base).href;
-  }
-
-  // Returns the body text, a promise of it for a Request body, or null when
-  // the body cannot be JSON text.
-  function requestBody(input, init) {
-    const body = init?.body;
-    if (body !== undefined && body !== null) return typeof body === 'string' ? body : null;
-    return input instanceof NativeRequest ? input.clone().text() : null;
-  }
-
-  function requestSignal(input, init) {
-    if (init !== undefined && init !== null && init.signal !== undefined) return init.signal;
-    return input instanceof NativeRequest ? input.signal : null;
-  }
-
-  function parseAction(text) {
-    let payload;
-    try {
-      payload = parseJson(text);
-    } catch {
-      return null;
-    }
-    if (payload === null || typeof payload !== 'object' || Array.isArray(payload)) return null;
-    const name = payload.action;
-    if (!OBSERVED_ACTIONS.includes(name)) return null;
-    const args = payload.args ?? {};
-    if (typeof args !== 'object' || Array.isArray(args)) return null;
-    const collection = args.collection ?? 'items';
-    if (typeof collection !== 'string') return null;
-    return {name, args, collection};
-  }
-
-  function isWrite(action) {
-    return action.name === CREATE || action.name === PUT;
-  }
-
-  // The records API accepts these writes at the limit when their record
-  // exists: a create that replays a known idempotency key, and a put to a known
-  // record. A key or id is known when this page saw its record saved, or sent
-  // it in a write whose outcome is unknown.
-  function mayStillSucceed(action) {
-    if (action.name === CREATE) {
-      const idempotencyKey = action.args.idempotency_key;
-      return typeof idempotencyKey === 'string'
-        && knownKeys.has(recordKey(action.collection, idempotencyKey));
-    }
-    const id = action.args.id;
-    return typeof id === 'string' && knownIds.has(recordKey(action.collection, id));
-  }
-
-  function rememberUnknownOutcome(action) {
-    if (action.name === CREATE) {
-      rememberIdempotencyKey(action.collection, action.args.idempotency_key, null);
-    } else {
-      rememberId(action.collection, action.args.id);
-    }
-  }
-
-  // The API rejects a known key or id for capacity only when its record does
-  // not exist.
-  function revokeExemption(action) {
-    if (action.name === PUT) {
-      forgetId(action.collection, action.args.id);
-      return;
-    }
-    const key = recordKey(action.collection, action.args.idempotency_key);
-    const savedId = knownKeys.get(key);
-    knownKeys.delete(key);
-    if (typeof savedId === 'string') forgetRecord(savedId);
-  }
-
-  // A probe that never settles stops holding writes back after the longest
-  // window.
-  function windowIsOpen(time) {
-    if (time < windowEndsAt) return true;
-    return activeProbe !== null && time - activeProbe.startedAt < MAX_WINDOW_MS;
+</script>
+<script>(function(){var loc=location.href.replace(/#.*$/,"");var ATTR_NAMES=["data-product-id","data-productid","data-product_id","product-id","productid","product_id","data-source-entity-id","source-entity-id","source_entity_id","data-product","data-metadata","data-meta"];var DATASET_KEYS=["productId","productid","product_id","sourceEntityId","sourceentityid","source_entity_id","product","metadata","meta"];function readProductId(value){if(typeof value!=="string"||value.length===0)return null;if(/^[0-9]{6,}$/.test(value))return value;var match=value.match(/(?:product(?:_|-)?id|source(?:_|-)?entity(?:_|-)?id)["'=:\s]+([0-9]{6,})/i);return match?match[1]:null}function extractProductId(start){for(var node=start;node&&node!==document.body;node=node.parentElement){for(var i=0;i<ATTR_NAMES.length;i++){var attrValue=node.getAttribute&&node.getAttribute(ATTR_NAMES[i]);var attrProductId=readProductId(attrValue);if(attrProductId)return attrProductId}var dataset=node.dataset||null;if(dataset){for(var j=0;j<DATASET_KEYS.length;j++){var dataValue=dataset[DATASET_KEYS[j]];var dataProductId=readProductId(dataValue);if(dataProductId)return dataProductId}}}return null}function isInlineMediaSlotElement(node){return !!(node&&node.getAttribute&&node.getAttribute("data-clippy-inline-media-slot")!==null)}function findInlineMediaSlot(start){for(var node=start;node&&node!==document.body;node=node.parentElement){if(isInlineMediaSlotElement(node))return node}return null}function readInlineMediaUrl(node){if(!node)return null;return node.getAttribute&&((node.getAttribute("data-clippy-inline-media-url")||node.getAttribute("data-url")||node.getAttribute("data_url")))||node.href||null}function stripHash(url){return String(url).replace(/#.*$/,"")}function urlsMatch(a,b){if(!a||!b)return false;try{return stripHash(new URL(a,loc).href)===stripHash(new URL(b,loc).href)}catch(_){return stripHash(a)===stripHash(b)}}function isFirstPartyReelUrl(value){try{var url=new URL(value,loc);if(url.protocol!=="https:")return false;var host=url.hostname.toLowerCase();var supported=host==="instagram.com"||host.endsWith(".instagram.com")||host==="facebook.com"||host.endsWith(".facebook.com");return supported&&/\/reels?\//i.test(url.pathname)}catch(_){return false}}function isInlineMediaUrlClick(node,href){var slot=findInlineMediaSlot(node);if(!slot)return false;var slotUrl=readInlineMediaUrl(slot);if(slotUrl)return urlsMatch(href,slotUrl);return isFirstPartyReelUrl(href)}function findDataHref(start){for(var node=start;node&&node!==document.body;node=node.parentElement){if(node.getAttribute){var href=node.getAttribute("data-href")||node.getAttribute("data-url");if(href)return{href:href,node:node}}}return null}var nativeOpen=window.open;window.open=function(url){if(parent!==window&&typeof url==="string"&&/^https?:\/\//.test(url)){if(navigator.userActivation&&navigator.userActivation.isActive)parent.postMessage({type:"ecto:usercontent-link-click",href:url},"*");return null}return nativeOpen?nativeOpen.apply(window,arguments):null};document.addEventListener("click",function(e){var target=e.target instanceof Element?e.target:null;if(!target)return;if(parent===window)return;var a=target.closest?target.closest("a[href]"):null;if(a&&a.href&&/^https?:\/\//.test(a.href)&&a.href.replace(/#.*$/,"")!==loc){if(isInlineMediaUrlClick(a,a.href))return;var productId=extractProductId(target)||extractProductId(a);if(productId){e.preventDefault();parent.postMessage({type:"ecto-artifact-link-click",productId:productId},"*");return}e.preventDefault();parent.postMessage({type:"ecto:usercontent-link-click",href:a.href},"*");return}var dataHref=findDataHref(target);if(dataHref&&/^https?:\/\//.test(dataHref.href)&&dataHref.href.replace(/#.*$/,"")!==loc){if(isInlineMediaUrlClick(dataHref.node,dataHref.href))return;e.preventDefault();parent.postMessage({type:"ecto:usercontent-link-click",href:dataHref.href},"*")}},true)})();</script><script>(function(){var FOCUS_TYPE="ecto:artifact-focus-request";var CLOSE_TYPE="ecto:artifact-close-request";function focusArtifactDocument(){var body=document.body;if(!body)return;try{window.focus();}catch(e){}if(!body.hasAttribute("tabindex"))body.setAttribute("tabindex","-1");try{body.focus({preventScroll:true});}catch(e){try{body.focus();}catch(e2){}}}window.addEventListener("message",function(event){if(event.source!==window.parent)return;var data=event.data;if(!data||typeof data!=="object"||daedAt < MAX_WINDOW_MS;
   }
 
   function openWindow(sentEpoch) {
